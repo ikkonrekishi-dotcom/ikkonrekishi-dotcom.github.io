@@ -1,0 +1,1 @@
+{"name":"マンガ棚チェック","short_name":"マンガ棚","description":"本屋で、もう持っている漫画を買わないための、ダブり買い・買い忘れ防止ツール","start_url":"/","display":"standalone","background_color":"#fdfcfa","theme_color":"#b3541e","lang":"ja","scope":"/","icons":[{"src":"pwa-192.png","sizes":"192x192","type":"image/png"},{"src":"pwa-512.png","sizes":"512x512","type":"image/png"}]}
